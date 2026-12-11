@@ -21,6 +21,7 @@
 ## Container Management
 
 - [Arcane :3552](https://getarcane.app)
+- [Beszel :8090](https://beszel.dev)
 - [Dockge :5001](https://dockge.kuma.pet)
 - [Dockhand :3000](https://dockhand.pro)
 - [Dozzle :8080](https://dozzle.dev)

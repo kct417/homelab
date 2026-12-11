@@ -19,6 +19,8 @@ include:
   # Container Management
   - path: ./docker/containers/arcane.yaml
     env_file: ./env/arcane.env
+  - path: ./docker/containers/beszel.yaml
+    env_file: ./env/beszel.env
   - ./docker/containers/dockge.yaml
   - ./docker/containers/dockhand.yaml
   - ./docker/containers/dozzle.yaml

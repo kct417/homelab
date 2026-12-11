@@ -1,0 +1,13 @@
+http:
+  routers:
+    beszel:
+      rule: "Host(`beszel.internal`)"
+      entryPoints:
+        - web
+      service: beszel
+
+  services:
+    beszel:
+      loadBalancer:
+        servers:
+          - url: "http://beszel:8090"
