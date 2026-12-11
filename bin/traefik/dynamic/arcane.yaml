@@ -1,0 +1,13 @@
+http:
+  routers:
+    arcane:
+      rule: "Host(`arcane.internal`)"
+      entryPoints:
+        - web
+      service: arcane
+
+  services:
+    arcane:
+      loadBalancer:
+        servers:
+          - url: "http://arcane:3552"

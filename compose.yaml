@@ -17,6 +17,8 @@ include:
   - ./docker/supports/whisparr.yaml
 
   # Container Management
+  - path: ./docker/containers/arcane.yaml
+    env_file: ./env/arcane.env
   - ./docker/containers/dockge.yaml
   - ./docker/containers/dockhand.yaml
   - ./docker/containers/dozzle.yaml
