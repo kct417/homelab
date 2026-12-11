@@ -1,12 +1,9 @@
 #!/usr/bin/env bash
 
-mkdir -v cache
-mkdir -v config
-mkdir -v data
-mkdir -v media
-mkdir -v stacks
+mkdir -v ${PWD}/media
+mkdir -v ${PWD}/state
 
-for template in env/*.example.env; do
+for template in ${PWD}/env/*.example.env; do
   target="${template/.example/}"
 
   if [ ! -f "$target" ]; then
